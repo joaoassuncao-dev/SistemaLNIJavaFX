@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane id="painelPrincipal"
+            minHeight="720.0"
+            minWidth="1280.0"
+            maxHeight="1.7976931348623157E308"
+            maxWidth="1.7976931348623157E308"
+            stylesheets="@style/stylesheet.css"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.sistema.sistemalni.frontend.controller.ChartController">
+    <top>
+        <AnchorPane
+                prefHeight="85.0"
+                maxWidth="1.7976931348623157E308"
+                styleClass="painelCabecalho"
+                BorderPane.alignment="CENTER">
+            <children>
+                <ImageView fitHeight="42.0" fitWidth="245.0" layoutX="14.0" layoutY="22.0" pickOnBounds="true"
+                           preserveRatio="true" AnchorPane.bottomAnchor="21.0" AnchorPane.leftAnchor="14.0"
+                           AnchorPane.rightAnchor="1044.483871459961" AnchorPane.topAnchor="22.0">
+                    <image>
+                        <Image url="@Image/lni.png"/>
+                    </image>
+                </ImageView>
+            </children>
+        </AnchorPane>
+    </top>
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE"
+                 maxHeight="1.7976931348623157E308"
+                 maxWidth="1.7976931348623157E308"
+                 BorderPane.alignment="CENTER">
+            <tabs>
+                <Tab text="Dados">
+                    <content>
+                        <fx:include fx:id="dados" source="DadosView.fxml"/>
+                    </content>
+                </Tab>
+                <Tab text="Tipos de Dados">
+                    <content>
+                        <fx:include fx:id="tipos" source="TiposView.fxml"/>
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,41 @@
+.root {        
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, dimgrey, lightgrey);
+    -fx-font-family: "Inter";
+    -fx-font-size: 14;        
+}
+
+GridPane {
+    -fx-halignment: center;
+    -fx-hgap: 15;
+    -fx-vgap: 15;
+}
+
+TextField { 
+    -fx-min-width: 50px;
+    -fx-max-width: 200px;
+    -fx-background-color: transparent;
+    -fx-border-width: 1px;
+    -fx-border-color: dimgrey;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+ComboBox {
+    -fx-min-width: 200px; 
+    -fx-max-width: 200px;
+    -fx-background-color: transparent;
+    -fx-border-width: 1px;
+    -fx-border-color: dimgrey;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.button {
+    -fx-background-color: transparent;
+    transition: 0.3s;
+}
+
+.button:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}

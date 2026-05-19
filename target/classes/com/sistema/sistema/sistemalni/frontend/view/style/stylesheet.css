@@ -1,0 +1,68 @@
+BorderPane {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, dimgrey, lightgrey);
+    -fx-font-family: "Inter";
+}
+
+.painelCabecalho {
+    -fx-background-color: transparent;
+    -fx-padding: 10px 20px 10px 20px;
+    -fx-border-color: grey;
+    -fx-border-width: 0 0 2 0;
+}
+
+HBox {
+    -fx-background-color: transparent;
+}
+
+.botao {
+    -fx-background-color: grey;
+    -fx-padding: 10px 20px 10px 20px;
+    -fx-text-fill: white;
+    -fx-border-width: 1px;
+    -fx-border-color: dimgrey;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.tab-pane {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, dimgrey, lightgrey);
+}
+
+.tab-pane .tab-header-background {
+    -fx-background-color: transparent;
+    -fx-border-color: grey;
+    -fx-border-width: 0 0 2 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: grey;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: dimgrey; /* Cor da aba selecionada */
+}
+
+.painelBotoes {
+    -fx-background-color: transparent;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+    -fx-alignment: center;
+}
+
+.table-view {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+}
